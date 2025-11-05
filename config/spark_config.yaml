@@ -1,0 +1,5 @@
+spark:
+  master: "yarn"
+  app_name: "Khalil_Boulbir_BigData_Project"
+  deployMode: "cluster"
+  
